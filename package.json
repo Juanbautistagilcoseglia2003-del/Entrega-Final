@@ -1,0 +1,27 @@
+{
+  "name": "nexo-web-integrador",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trabajo práctico integrador: plataforma de hosting y desarrolladores",
+  "type": "module",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=.env server/index.js",
+    "build": "next build --webpack",
+    "start": "node --env-file-if-exists=.env server/index.js --production",
+    "db:init": "node --env-file-if-exists=.env scripts/init-db.js",
+    "db:export": "node --env-file-if-exists=.env scripts/export-db.js",
+    "test": "node --test tests/*.test.js",
+    "test:http": "node scripts/test-http.js",
+    "test:e2e": "node scripts/browser-demo.js",
+    "mail:verify": "node --env-file-if-exists=.env scripts/verify-mail.js"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "handlebars": "4.7.10",
+    "nodemailer": "10.6.3"
+  },
+  "devDependencies": { "playwright": "1.65.2" }
+}
