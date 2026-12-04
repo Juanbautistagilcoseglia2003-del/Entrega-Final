@@ -1,6 +1,6 @@
 # Guion de video · Nexo
 
-Duración sugerida: **4 a 6 minutos**. Es un guion, no un video grabado. Grabar la aplicación real después de instalar dependencias y configurar el correo.
+Ya hay un recorrido automatizado subtitulado en [demo.mp4](demo.mp4), con la aplicación real y recepción SMTP en Mailpit. Este guion adicional sirve si preferís grabar una presentación personal con narración, de **4 a 6 minutos**. Para demostrar recepción externa, configurar primero un proveedor SMTP propio.
 
 ## Preparación
 

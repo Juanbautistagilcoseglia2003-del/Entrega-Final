@@ -18,7 +18,7 @@
 | `package.json` incluido | Versiones fijadas y scripts de ejecución | Raíz del repositorio |
 | Sin `node_modules` | `.gitignore` y ZIP filtrado | Archivos del repositorio |
 | Repositorio público | `Juanbautistagilcoseglia2003-del/Entrega-Final` | Enlace público al código |
-| Video demostrativo | El flujo de GitHub intenta generar `docs/demo.mp4`; guion de presentación personal incluido | Comprobar que el video existe y se reproduce |
+| Video demostrativo | Video subtitulado generado en `docs/demo.mp4`; guion de presentación personal adicional | Comprobar que el video existe y se reproduce |
 
 ## Preparación final
 
@@ -53,10 +53,10 @@ git push -u origin main
 >
 > Repositorio público: https://github.com/Juanbautistagilcoseglia2003-del/Entrega-Final
 >
-> Video demostrativo: completar con el enlace real.
+> Video demostrativo: https://github.com/Juanbautistagilcoseglia2003-del/Entrega-Final/blob/main/docs/demo.mp4
 >
 > Tecnologías: Next.js, React, Node.js, SQLite, Handlebars y Nodemailer.
 >
 > Instrucciones de instalación en README.md; exportación SQL en database/nexo-export.sql.
 
-No enviar este texto con el enlace al video sin completar. Comprobar el resultado de GitHub Actions, reproducir el video generado si existe y decidir si el docente acepta una bandeja SMTP de pruebas o exige una casilla externa. Si exige correo externo, configurarlo y agregar esa recepción al video.
+El código y el video ya están publicados. Reproducir el video y confirmar si el docente acepta una bandeja SMTP de pruebas o exige una casilla externa. Si exige correo externo, configurarlo y agregar esa recepción al video.

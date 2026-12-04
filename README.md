@@ -4,9 +4,9 @@ Sitio de hosting y red de desarrolladores. Implementa un frontend Next.js, un se
 
 **Autor:** Juan Bautista Gil Coseglia. Proyecto académico. Los perfiles, sitios y precios de ejemplo son ficticios.
 
-[Repositorio público](https://github.com/Juanbautistagilcoseglia2003-del/Entrega-Final) · [Verificaciones de GitHub Actions](https://github.com/Juanbautistagilcoseglia2003-del/Entrega-Final/actions)
+[Repositorio público](https://github.com/Juanbautistagilcoseglia2003-del/Entrega-Final) · [Video demostrativo (MP4)](docs/demo.mp4) · [Pruebas y capturas](docs/PRUEBAS-CI.md)
 
-El flujo de GitHub comprueba las dependencias completas, ejecuta pruebas HTTP y de navegador y, si termina correctamente, agrega un video subtitulado en `docs/demo.mp4` y evidencia en `docs/PRUEBAS-CI.md`. Esa grabación demuestra correo SMTP en Mailpit, una bandeja local de pruebas; no es una prueba de recepción en Gmail u otra casilla externa.
+La verificación completa en GitHub Actions terminó correctamente: 28 pruebas automáticas, 12 pruebas adicionales con HTTP real y un recorrido Chromium en escritorio y móvil. El video subtitulado está en `docs/demo.mp4`; las capturas y el informe, en `docs/PRUEBAS-CI.md`. La grabación demuestra envío y recepción SMTP en Mailpit, una bandeja local de pruebas. Para recibir mensajes en Gmail u otra casilla externa hay que configurar un proveedor SMTP propio en `.env`.
 
 ## Instalación rápida
 
@@ -130,7 +130,7 @@ Node.js recibe las llamadas `/api/*` y Next.js procesa el resto. El servidor usa
 
 ## Entrega
 
-Consultar `docs/ENTREGA.md` y `docs/GUION-VIDEO.md`. Antes de entregar: instalar todas las dependencias, completar SMTP, comprobar recepción real, recorrer la versión de escritorio y móvil, ejecutar pruebas, grabar el video y publicar el código en un repositorio público. El ZIP no contiene `node_modules`, `.next`, `.env` ni bases privadas.
+Consultar `docs/ENTREGA.md` y `docs/GUION-VIDEO.md`. El código ya está publicado en el repositorio público, con SQL, pruebas, capturas y video. Antes de enviarlo a la institución: revisar el video y confirmar si se exige recepción en una casilla externa; si es así, configurar SMTP propio y añadir esa recepción a la demostración. El ZIP no contiene `node_modules`, `.next`, `.env` ni bases privadas.
 
 La consigna adjunta indica fecha **20/02/2026**. Se conserva el dato tal como aparece: confirmar con la institución cuál es la fecha aplicable a esta entrega.
 
