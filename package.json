@@ -10,6 +10,7 @@
     "build": "next build --webpack",
     "start": "node --env-file-if-exists=.env server/index.js --production",
     "db:init": "node --env-file-if-exists=.env scripts/init-db.js",
+    "db:import": "node --env-file-if-exists=.env scripts/import-db.js",
     "db:export": "node --env-file-if-exists=.env scripts/export-db.js",
     "test": "node --test tests/*.test.js",
     "test:http": "node scripts/test-http.js",

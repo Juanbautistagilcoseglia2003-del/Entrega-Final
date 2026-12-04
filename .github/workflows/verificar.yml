@@ -33,7 +33,7 @@ jobs:
         with:
           node-version: '24'
       - name: Instalar dependencias
-        run: npm install --no-audit --no-fund
+        run: npm ci --no-audit --no-fund
       - name: Pruebas de controladores, SQL y plantillas
         run: npm test
       - name: Pruebas HTTP reales

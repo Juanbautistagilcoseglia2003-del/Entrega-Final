@@ -1,62 +1,38 @@
-# Matriz de requisitos y pasos de entrega
+# Requisitos y entrega
 
-## Correspondencia con la consigna
+Correspondencia con «Trabajo práctico final - Recuperatorio», Diplomatura en programación web full stack con React JS.
 
-| Requisito | Implementación | Evidencia a mostrar |
+| Requisito | Implementación | Evidencia |
 | --- | --- | --- |
-| Al menos cuatro secciones | Inicio, Planes, Desarrolladores, Contacto y Mi panel | Recorrido por la navegación |
-| Frontend Next.js | App Router en `app/`, componentes React | Páginas y `package.json` |
-| Servidor Node.js | `server/index.js` y `server/app.js` | Arranque y endpoints `/api/*` |
-| Handlebars | `server/views/contact.hbs` y `contact-text.hbs` | Correo recibido y vista HTML desde Consultas |
-| Formulario que envía email | `POST /api/contact`, Nodemailer SMTP y destinatario fijo | Envío desde el formulario y recepción en `CONTACT_TO` |
-| Lectura de registros | Tabla de proyectos y detalle | Abrir panel y un proyecto |
-| Escritura de registros | Modal Nuevo proyecto | Crear y ver aparecer la fila |
-| Modificación | Modal Editar proyecto | Cambiar nombre o estado y guardar |
-| Eliminación | Confirmación de eliminación | Eliminar la fila de prueba |
-| Navegación funcional | Enlaces Next.js, CTAs con asunto precargado y página 404 | Recorrido por las secciones |
-| Base exportada | `database/nexo-export.sql`, SQLite | Archivo en el repositorio e importación en una base nueva |
-| `package.json` incluido | Versiones fijadas y scripts de ejecución | Raíz del repositorio |
-| Sin `node_modules` | `.gitignore` y ZIP filtrado | Archivos del repositorio |
-| Repositorio público | `Juanbautistagilcoseglia2003-del/Entrega-Final` | Enlace público al código |
-| Video demostrativo | Video subtitulado generado en `docs/demo.mp4`; guion de presentación personal adicional | Comprobar que el video existe y se reproduce |
+| Al menos cuatro secciones | Inicio, Planes, Desarrolladores, Contacto y Mi panel | Cinco rutas navegables |
+| Frontend Next.js | App Router y componentes React | `app/`, `components/` y `package.json` |
+| Backend Node.js | Servidor HTTP y API | `server/index.js` y `server/app.js` |
+| Handlebars | Plantillas HTML y texto | Correo y vista de plantilla desde Consultas |
+| Envío desde formulario | Nodemailer y `CONTACT_TO` fijo | SMTP probado en Mailpit; pendiente comprobar una casilla externa |
+| Lectura | Tabla y detalle de proyectos | Panel |
+| Escritura | Nuevo proyecto | Alta en SQLite |
+| Modificación | Editar proyecto | Cambio conservado al recargar |
+| Eliminación | Eliminar con confirmación | Baja del registro de prueba |
+| Navegación | Enlaces Next.js, consulta por plan y perfil, página 404 | Recorrido de navegador |
+| SQL exportado | `database/nexo-export.sql` | Importación en una base nueva con `npm run db:import` |
+| Dependencias y exclusiones | `package.json`, lockfile y `.gitignore` | Sin `node_modules`, `.env` ni base privada versionados |
+| Repositorio público | `Juanbautistagilcoseglia2003-del/Entrega-Final` | Enlace público |
+| Video | `docs/demo.mp4` | Recorrido automatizado subtitulado; completar recepción externa |
 
-## Preparación final
+## Antes de presentar
 
-1. Instalar con `npm install`, copiar `.env.example` a `.env` y ejecutar `npm run db:init`.
-2. Configurar SMTP y destinatario real. Ejecutar `npm run mail:verify`.
+1. Seguir el [README](../README.md) desde una carpeta nueva. Importar SQL antes de `db:init`.
+2. Configurar el correo con [CORREO.md](CORREO.md), enviar el formulario y abrir el mensaje recibido.
 3. Ejecutar `npm test`, `npm run test:http` y `npm run build`.
-4. Con `npm run dev`, recorrer todas las páginas y probar el panel a 390 px y en escritorio.
-5. Enviar el formulario; confirmar que el mensaje aparece como **Enviado** y que llegó al destinatario.
-6. Grabar el recorrido indicado en el guion. No mostrar `.env` ni credenciales del proveedor de correo.
-7. Ejecutar `npm run db:export` con los datos que se quieran entregar. Revisar que los proyectos no contengan datos personales reales.
-8. Crear un repositorio **público** llamado, por ejemplo, `nexo-integrador` y subir los archivos del proyecto.
+4. Usar el [guion](GUION-VIDEO.md) para preparar una presentación y explicar las tecnologías y el ciclo CRUD.
+5. Mostrar las cinco secciones, alta, lectura, edición, persistencia, baja y recepción del correo. Ocultar credenciales.
+6. Verificar que el docente pueda abrir el repositorio y reproducir o descargar el video. Si se publica otra grabación, usar su enlace en la entrega.
 
-Si usás Git desde esta carpeta, comprobar primero la lista de archivos a publicar:
+## Enlaces
 
-```bash
-git init
-git add .
-git status
-git commit -m "Implementa Nexo: trabajo practico integrador"
-git branch -M main
-git remote add origin https://github.com/TU-USUARIO/nexo-integrador.git
-git push -u origin main
-```
+- Repositorio: https://github.com/Juanbautistagilcoseglia2003-del/Entrega-Final
+- Video existente: https://github.com/Juanbautistagilcoseglia2003-del/Entrega-Final/blob/main/docs/demo.mp4
+- Base: [database/nexo-export.sql](../database/nexo-export.sql)
+- Instalación y acceso: [README.md](../README.md)
 
-`TU-USUARIO` es un ejemplo: reemplazar por el destino real. No ejecutar `remote add` si ya existe un origen. El directorio tiene que ser `nexo-web`, no su carpeta padre, para evitar publicar archivos de trabajo.
-
-## Texto sugerido para la plataforma de entrega
-
-> Proyecto: Nexo, plataforma de hosting y red de desarrolladores.
->
-> Autor: Juan Bautista Gil Coseglia.
->
-> Repositorio público: https://github.com/Juanbautistagilcoseglia2003-del/Entrega-Final
->
-> Video demostrativo: https://github.com/Juanbautistagilcoseglia2003-del/Entrega-Final/blob/main/docs/demo.mp4
->
-> Tecnologías: Next.js, React, Node.js, SQLite, Handlebars y Nodemailer.
->
-> Instrucciones de instalación en README.md; exportación SQL en database/nexo-export.sql.
-
-El código y el video ya están publicados. Reproducir el video y confirmar si el docente acepta una bandeja SMTP de pruebas o exige una casilla externa. Si exige correo externo, configurarlo y agregar esa recepción al video.
+El video actual verifica SMTP hasta una bandeja local de pruebas. La configuración real y su recepción externa siguen pendientes antes de presentar esa evidencia.
