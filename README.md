@@ -1,3 +1,15 @@
+**Estimada profesora:**
+
+**Quisiera aclarar que, para completar este trabajo dentro del plazo de entrega, necesité recurrir a la asistencia de herramientas de inteligencia artificial, específicamente ChatGPT Codex y Gemini. Preferí presentarlo y ser transparente sobre la asistencia recibida, en lugar de dejarlo incompleto.**
+
+**Soy consciente de la importancia de comprender y poder desarrollar por mi cuenta los contenidos de la cursada. Por eso, una vez que logre ponerme al día, quisiera realizar nuevamente el trabajo con mayor autonomía y volver a presentarlo, si usted lo permite.**
+
+**Le agradezco su comprensión y el tiempo dedicado a evaluar esta entrega. Le deseo un buen día.**
+
+**Juan Bautista Gil Coseglia**
+
+---
+
 # Nexo
 
 Trabajo práctico integrador: plataforma de hosting y red de desarrolladores. Incluye un sitio público y un panel privado para administrar proyectos y consultar mensajes. Los perfiles, clientes y precios son datos de demostración.
