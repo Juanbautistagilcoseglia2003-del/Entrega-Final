@@ -52,13 +52,13 @@ try{
  await page.getByLabel('Cliente',{exact:true}).fill('Cliente de demostración');
  await page.getByLabel('Email del cliente',{exact:true}).fill('cliente@example.com');
  await page.getByLabel('Dominio',{exact:false}).fill('video-demo.example');
- await page.getByLabel('Plan',{exact:true}).selectOption('profesional');
+ await page.locator('select[name=plan]').selectOption('profesional');
  await hold(2500);await page.getByRole('button',{name:'Guardar proyecto',exact:true}).click();
  await page.getByRole('button',{name:'Video demo',exact:true}).waitFor();await hold(2500);
  caption('Lectura y modificación: abrimos el detalle y cambiamos el proyecto a Activo.');
  await page.getByRole('button',{name:'Video demo',exact:true}).click();await hold(3000);
  await page.getByRole('button',{name:'Editar proyecto',exact:true}).click();
- await page.getByLabel('Estado',{exact:true}).selectOption('activo');await hold(2000);
+ await page.locator('select[name=status]').selectOption('activo');await hold(2000);
  await page.getByRole('button',{name:'Guardar proyecto',exact:true}).click();
  await page.getByRole('status').filter({hasText:'Proyecto actualizado'}).waitFor();
  await page.reload();await page.getByRole('button',{name:'Video demo',exact:true}).waitFor();
@@ -85,6 +85,10 @@ try{
  assert.deepEqual(errors,[],'No debe haber errores de JavaScript en el navegador');
  caption('Recorrido finalizado: navegación, CRUD, persistencia y recepción SMTP en una bandeja de prueba.');await hold(4000);
  video=page.video();
+}catch(error){
+ await page.screenshot({path:'artifacts/error.png',fullPage:true});
+ await writeFile('artifacts/error.txt',await page.locator('body').innerText());
+ throw error;
 }finally{await context.close();await browser.close();}
 await copyFile(await video.path(),'artifacts/demo.webm');
 const end=Date.now()-started;
